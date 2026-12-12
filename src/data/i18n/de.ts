@@ -88,12 +88,12 @@ export const de: TranslationBundle = {
     galleryTitle: "Maître Rodrigue NJIKE in Bildern",
     gallerySubtitle: "Vereidigung, Plädoyers vor Gericht und institutionelle Präsenz in Yaoundé.",
     galleryItems: [
-      { src: "/assets/aistudio/3_be4a361e.jpeg", caption: "Feierliche Vereidigung vor dem Gericht", context: "Rechtsanwaltskammer Kamerun" },
+      { src: "/assets/processed/clean_3_serment.jpg", caption: "Feierliche Vereidigung vor dem Gericht", context: "Rechtsanwaltskammer Kamerun" },
       { src: "/assets/processed/gallery_bar_gown.jpg", caption: "Traditionelle Robe der Kammer", context: "Tradition und Präzision" },
-      { src: "/assets/aistudio/14_e169b483.jpeg", caption: "Vor dem Obersten Gerichtshof Kameruns", context: "Yaoundé · Höhere Gerichte" },
+      { src: "/assets/processed/clean_14_supreme.jpg", caption: "Vor dem Obersten Gerichtshof Kameruns", context: "Yaoundé · Höhere Gerichte" },
       { src: "/assets/processed/gallery_barre.jpg", caption: "In Anwaltsrobe im Gerichtssaal", context: "Verteidigung & Vertretung" },
       { src: "/assets/processed/gallery_palais.jpg", caption: "Am Justizpalast", context: "Prozessführung" },
-      { src: "/assets/aistudio/13_d766ecc3.jpeg", caption: "Kulturelle Verbundenheit in Kamerun", context: "Identität und Nähe" },
+      { src: "/assets/processed/clean_13_culture.jpg", caption: "Kulturelle Verbundenheit in Kamerun", context: "Identität und Nähe" },
     ],
     conferenceTitle: "Vorträge & Juristische Kolloquien",
     conferenceSubtitle:

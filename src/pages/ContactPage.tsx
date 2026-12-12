@@ -175,7 +175,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ t, initialDomainId }) 
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-[#0E1530]">
               <div className="flex items-center justify-center overflow-hidden bg-slate-100 dark:bg-slate-950">
                 <img
-                  src="/assets/aistudio/4_c6f86ace.jpeg"
+                  src="/assets/processed/clean_4_contact_full.jpg"
                   alt={t.meta.founderName}
                   referrerPolicy="no-referrer"
                   className="h-auto w-full object-contain"

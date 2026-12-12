@@ -90,7 +90,7 @@ export const fr: TranslationBundle = {
     gallerySubtitle: "Prestation de serment, plaidoiries devant les juridictions et présence institutionnelle à Yaoundé.",
     galleryItems: [
       {
-        src: "/assets/aistudio/3_be4a361e.jpeg",
+        src: "/assets/processed/clean_3_serment.jpg",
         caption: "Prestation de serment solennelle devant la Cour",
         context: "Barreau du Cameroun",
       },
@@ -100,7 +100,7 @@ export const fr: TranslationBundle = {
         context: "Tradition et rigueur professionnelle",
       },
       {
-        src: "/assets/aistudio/14_e169b483.jpeg",
+        src: "/assets/processed/clean_14_supreme.jpg",
         caption: "Devant la Cour Suprême du Cameroun",
         context: "Yaoundé · Juridictions supérieures",
       },
@@ -115,7 +115,7 @@ export const fr: TranslationBundle = {
         context: "Suivi des dossiers contentieux",
       },
       {
-        src: "/assets/aistudio/13_d766ecc3.jpeg",
+        src: "/assets/processed/clean_13_culture.jpg",
         caption: "Ancrage culturel et rayonnement au Cameroun",
         context: "Identité et proximité",
       },

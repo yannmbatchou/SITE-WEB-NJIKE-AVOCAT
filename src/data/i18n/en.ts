@@ -90,7 +90,7 @@ export const en: TranslationBundle = {
     gallerySubtitle: "Swearing-in ceremony, courtroom advocacy, and institutional presence in Yaoundé.",
     galleryItems: [
       {
-        src: "/assets/aistudio/3_be4a361e.jpeg",
+        src: "/assets/processed/clean_3_serment.jpg",
         caption: "Solemn Oath of Office before the Court",
         context: "Cameroon Bar Association",
       },
@@ -100,7 +100,7 @@ export const en: TranslationBundle = {
         context: "Legal Tradition & Rigor",
       },
       {
-        src: "/assets/aistudio/14_e169b483.jpeg",
+        src: "/assets/processed/clean_14_supreme.jpg",
         caption: "At the Supreme Court of Cameroon",
         context: "Yaoundé · Appellate Advocacy",
       },
@@ -115,7 +115,7 @@ export const en: TranslationBundle = {
         context: "Active Litigation Practice",
       },
       {
-        src: "/assets/aistudio/13_d766ecc3.jpeg",
+        src: "/assets/processed/clean_13_culture.jpg",
         caption: "Cultural Heritage & Community Roots",
         context: "Cameroonian Identity",
       },

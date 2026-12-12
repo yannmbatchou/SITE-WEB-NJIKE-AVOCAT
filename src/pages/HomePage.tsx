@@ -17,24 +17,24 @@ interface HomePageProps {
 }
 
 const HERO_SLIDES = [
-  '/assets/aistudio/3_be4a361e.jpeg',
-  '/assets/aistudio/14_e169b483.jpeg',
-  '/assets/aistudio/11_b3c116f9.jpeg',
+  '/assets/processed/clean_3_serment.jpg',
+  '/assets/processed/clean_14_supreme.jpg',
+  '/assets/processed/clean_11_barre_hero.jpg',
   '/assets/processed/home_robe_courtyard.jpg',
   '/assets/processed/home_veste_noir.jpg',
   '/assets/processed/home_grey_suit.jpg',
 ];
 
 const FOUNDER_LEFT_SLIDES = [
-  '/assets/aistudio/14_e169b483.jpeg',
+  '/assets/processed/clean_14_supreme.jpg',
   '/assets/processed/home_robe_courtyard.jpg',
-  '/assets/aistudio/13_d766ecc3.jpeg',
+  '/assets/processed/clean_13_culture.jpg',
 ];
 
 const FOUNDER_RIGHT_SLIDES = [
   '/assets/processed/home_veste_noir.jpg',
   '/assets/processed/home_grey_suit.jpg',
-  '/assets/aistudio/22_509841eb.jpeg',
+  '/assets/processed/clean_22_palms.jpg',
 ];
 
 export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {

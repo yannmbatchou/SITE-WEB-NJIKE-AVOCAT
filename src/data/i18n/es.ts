@@ -89,7 +89,7 @@ export const es: TranslationBundle = {
     gallerySubtitle: "Juramento solemne, estrados judiciales y presencia institucional en Yaundé.",
     galleryItems: [
       {
-        src: "/assets/aistudio/3_be4a361e.jpeg",
+        src: "/assets/processed/clean_3_serment.jpg",
         caption: "Juramento solemne ante el Tribunal",
         context: "Colegio de Abogados de Camerún",
       },
@@ -99,7 +99,7 @@ export const es: TranslationBundle = {
         context: "Tradición y rigor jurídico",
       },
       {
-        src: "/assets/aistudio/14_e169b483.jpeg",
+        src: "/assets/processed/clean_14_supreme.jpg",
         caption: "Ante el Tribunal Supremo de Camerún",
         context: "Yaundé · Altas jurisdicciones",
       },
@@ -114,7 +114,7 @@ export const es: TranslationBundle = {
         context: "Seguimiento procesal",
       },
       {
-        src: "/assets/aistudio/13_d766ecc3.jpeg",
+        src: "/assets/processed/clean_13_culture.jpg",
         caption: "Arraigo cultural en Camerún",
         context: "Identidad y cercanía",
       },

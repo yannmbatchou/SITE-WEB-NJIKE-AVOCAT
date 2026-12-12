@@ -88,12 +88,12 @@ export const ar: TranslationBundle = {
     galleryTitle: "الأستاذ رودريغ نجيكي في صور",
     gallerySubtitle: "أداء القسم القانوني، والمرافعات أمام المحاكم، والحضور المؤسسي في ياوندي.",
     galleryItems: [
-      { src: "/assets/aistudio/3_be4a361e.jpeg", caption: "أداء اليمين القانونية أمام المحكمة", context: "نقابة المحامين في الكاميرون" },
+      { src: "/assets/processed/clean_3_serment.jpg", caption: "أداء اليمين القانونية أمام المحكمة", context: "نقابة المحامين في الكاميرون" },
       { src: "/assets/processed/gallery_bar_gown.jpg", caption: "الزي الرسمي لنقابة المحامين", context: "التقاليد والدقة المهنية" },
-      { src: "/assets/aistudio/14_e169b483.jpeg", caption: "أمام المحكمة العليا في الكاميرون", context: "ياوندي · المحاكم العليا" },
+      { src: "/assets/processed/clean_14_supreme.jpg", caption: "أمام المحكمة العليا في الكاميرون", context: "ياوندي · المحاكم العليا" },
       { src: "/assets/processed/gallery_barre.jpg", caption: "في قاعة المحكمة بالرداء الرسمي", context: "الدفاع والتمثيل" },
       { src: "/assets/processed/gallery_palais.jpg", caption: "في قصر العدالة", context: "متابعة الملفات القضائية" },
-      { src: "/assets/aistudio/13_d766ecc3.jpeg", caption: "الجذور الثقافية والحضور في الكاميرون", context: "الهوية والقرب من المجتمع" },
+      { src: "/assets/processed/clean_13_culture.jpg", caption: "الجذور الثقافية والحضور في الكاميرون", context: "الهوية والقرب من المجتمع" },
     ],
     conferenceTitle: "المداخلات والندوات القانونية",
     conferenceSubtitle:
