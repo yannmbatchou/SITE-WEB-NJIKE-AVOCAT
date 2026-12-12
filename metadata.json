@@ -1,0 +1,6 @@
+{
+  "name": "Cabinet d'Avocats Rodrigue NJIKE",
+  "description": "Site institutionnel du Cabinet d'Avocats Rodrigue NJIKE, Avocat au Barreau du Cameroun à Yaoundé — Conseil, Assistance, Défense et Représentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
