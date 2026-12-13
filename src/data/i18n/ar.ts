@@ -4,7 +4,7 @@ export const ar: TranslationBundle = {
   meta: {
     firmName: "مكتب المحاماة رودريغ نجيكي",
     shortBrand: "CABINET RODRIGUE NJIKE",
-    brochureLabel: "مكتب المحاماة رودريغ نجيكي، محامٍ لدى نقابة المحامين في الكاميرون",
+    brochureLabel: "مكتب المحاماة رودريغ نجيكي، محامون لدى نقابة المحامين في الكاميرون",
     fourPillars: "استشارة · مساعدة · دفاع · تمثيل قانوني",
     mottoLines: [
       "الدفاع عن حقوقكم.",
@@ -67,7 +67,7 @@ export const ar: TranslationBundle = {
       },
     ],
     founderSectionTitle: "المكتب والمؤسس",
-    founderBadge: "مكتب المحاماة رودريغ نجيكي، محامٍ لدى نقابة المحامين في الكاميرون",
+    founderBadge: "مكتب المحاماة رودريغ نجيكي، محامون لدى نقابة المحامين في الكاميرون",
     founderQuote:
       "نعتبر القانون أداة للحماية والوقاية والتنظيم وحل النزاعات.",
     domainsPreviewTitle: "مجالات اختصاصنا",
@@ -154,7 +154,7 @@ export const ar: TranslationBundle = {
     officeAddress: "ياوندي، إيفولان بون (مقابل ELECAM Efoulan)، جمهورية الكاميرون",
     officeHoursLabel: "أوقات العمل",
     officeHoursValue: "الإثنين – الجمعة: 08:00 – 18:00 · السبت بموعد مسبق",
-    officeBarLabel: "مكتب المحاماة رودريغ نجيكي، محامٍ لدى نقابة المحامين في الكاميرون",
+    officeBarLabel: "مكتب المحاماة رودريغ نجيكي، محامون لدى نقابة المحامين في الكاميرون",
     openGoogleMaps: "فتح الموقع في خرائط غوغل",
     formTitle: "طلب استشارة قانونية",
     formSubtitle: "تُعالج جميع الطلبات في سرية تامة وفقاً للسر المهني.",

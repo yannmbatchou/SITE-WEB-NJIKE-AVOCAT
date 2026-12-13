@@ -4,7 +4,7 @@ export const es: TranslationBundle = {
   meta: {
     firmName: "Bufete de Abogados Rodrigue NJIKE",
     shortBrand: "CABINET RODRIGUE NJIKE",
-    brochureLabel: "Bufete de Abogados Rodrigue NJIKE, Abogado del Colegio de Camerún",
+    brochureLabel: "Bufete de Abogados Rodrigue NJIKE, Abogados del Colegio de Camerún",
     fourPillars: "Asesoría · Asistencia · Defensa · Representación",
     mottoLines: [
       "La defensa de sus derechos.",
@@ -67,7 +67,7 @@ export const es: TranslationBundle = {
       },
     ],
     founderSectionTitle: "El Bufete y su Fundador",
-    founderBadge: "Bufete de Abogados Rodrigue NJIKE, Abogado del Colegio de Camerún",
+    founderBadge: "Bufete de Abogados Rodrigue NJIKE, Abogados del Colegio de Camerún",
     founderQuote:
       "Consideramos el derecho como un instrumento de protección, prevención, regulación y resolución de conflictos.",
     domainsPreviewTitle: "Áreas de Especialización",
@@ -182,7 +182,7 @@ export const es: TranslationBundle = {
     officeAddress: "Yaundé, Efoulan Pont (frente a ELECAM Efoulan), República de Camerún",
     officeHoursLabel: "Horario",
     officeHoursValue: "Lunes – Viernes: 08:00 – 18:00 · Sábados con cita previa",
-    officeBarLabel: "Bufete de Abogados Rodrigue NJIKE, Abogado del Colegio de Camerún",
+    officeBarLabel: "Bufete de Abogados Rodrigue NJIKE, Abogados del Colegio de Camerún",
     openGoogleMaps: "Ver en Google Maps",
     formTitle: "Solicitud de Consulta Jurídica",
     formSubtitle: "Cada consulta se trata bajo estricto secreto profesional.",

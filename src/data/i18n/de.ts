@@ -4,7 +4,7 @@ export const de: TranslationBundle = {
   meta: {
     firmName: "Anwaltskanzlei Rodrigue NJIKE",
     shortBrand: "CABINET RODRIGUE NJIKE",
-    brochureLabel: "Rechtsanwaltskanzlei Rodrigue NJIKE, Rechtsanwalt der Kammer Kamerun",
+    brochureLabel: "Rechtsanwaltskanzlei Rodrigue NJIKE, Rechtsanwälte der Kammer Kamerun",
     fourPillars: "Beratung · Beistand · Verteidigung · Vertretung",
     mottoLines: [
       "Die Verteidigung Ihrer Rechte.",
@@ -67,7 +67,7 @@ export const de: TranslationBundle = {
       },
     ],
     founderSectionTitle: "Die Kanzlei & Ihr Gründer",
-    founderBadge: "Rechtsanwaltskanzlei Rodrigue NJIKE, Rechtsanwalt der Kammer Kamerun",
+    founderBadge: "Rechtsanwaltskanzlei Rodrigue NJIKE, Rechtsanwälte der Kammer Kamerun",
     founderQuote:
       "Wir verstehen das Recht als ein Instrument des Schutzes, der Prävention, der Regulierung und der Konfliktlösung.",
     domainsPreviewTitle: "Unsere Rechtsgebiete",
@@ -158,7 +158,7 @@ export const de: TranslationBundle = {
     officeAddress: "Yaoundé, Efoulan Pont (gegenüber ELECAM Efoulan), Republik Kamerun",
     officeHoursLabel: "Erreichbarkeit",
     officeHoursValue: "Montag – Freitag: 08:00 – 18:00 Uhr · Samstag nach Vereinbarung",
-    officeBarLabel: "Rechtsanwaltskanzlei Rodrigue NJIKE, Rechtsanwalt der Kammer Kamerun",
+    officeBarLabel: "Rechtsanwaltskanzlei Rodrigue NJIKE, Rechtsanwälte der Kammer Kamerun",
     openGoogleMaps: "In Google Maps öffnen",
     formTitle: "Beratungsanfrage",
     formSubtitle: "Alle Angaben unterliegen der strengen anwaltlichen Schweigepflicht.",

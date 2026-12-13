@@ -4,7 +4,7 @@ export const en: TranslationBundle = {
   meta: {
     firmName: "Rodrigue NJIKE Law Firm",
     shortBrand: "CABINET RODRIGUE NJIKE",
-    brochureLabel: "Rodrigue NJIKE Law Firm, Attorney at the Cameroon Bar",
+    brochureLabel: "Rodrigue NJIKE Law Firm, Attorneys at the Cameroon Bar",
     fourPillars: "Counsel · Assistance · Defense · Representation",
     mottoLines: [
       "The defense of your rights.",
@@ -67,7 +67,7 @@ export const en: TranslationBundle = {
       },
     ],
     founderSectionTitle: "The Firm & Its Founder",
-    founderBadge: "Rodrigue NJIKE Law Firm, Attorney at the Cameroon Bar",
+    founderBadge: "Rodrigue NJIKE Law Firm, Attorneys at the Cameroon Bar",
     founderQuote:
       "We regard the law as an instrument of protection, prevention, regulation, and conflict resolution.",
     domainsPreviewTitle: "Practice Areas",
@@ -183,7 +183,7 @@ export const en: TranslationBundle = {
     officeAddress: "Yaoundé, Efoulan Pont (opposite ELECAM Efoulan), Republic of Cameroon",
     officeHoursLabel: "Availability",
     officeHoursValue: "Monday – Friday: 08:00 – 18:00 · Saturday by appointment",
-    officeBarLabel: "Rodrigue NJIKE Law Firm, Attorney at the Cameroon Bar",
+    officeBarLabel: "Rodrigue NJIKE Law Firm, Attorneys at the Cameroon Bar",
     openGoogleMaps: "Open in Google Maps",
     formTitle: "Legal Consultation Request",
     formSubtitle: "All inquiries are handled in strict confidence under attorney-client privilege.",

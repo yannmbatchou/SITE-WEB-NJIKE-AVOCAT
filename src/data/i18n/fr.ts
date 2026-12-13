@@ -4,7 +4,7 @@ export const fr: TranslationBundle = {
   meta: {
     firmName: "Cabinet d'Avocats Rodrigue NJIKE",
     shortBrand: "CABINET RODRIGUE NJIKE",
-    brochureLabel: "Cabinet d'Avocats Rodrigue NJIKE, Avocat au Barreau du Cameroun",
+    brochureLabel: "Cabinet d'Avocats Rodrigue NJIKE, Avocats au Barreau du Cameroun",
     fourPillars: "Conseil · Assistance · Défense · Représentation",
     mottoLines: [
       "La défense de vos droits.",
@@ -67,7 +67,7 @@ export const fr: TranslationBundle = {
       },
     ],
     founderSectionTitle: "Le Cabinet & Son Fondateur",
-    founderBadge: "Cabinet d'Avocats Rodrigue NJIKE, Avocat au Barreau du Cameroun",
+    founderBadge: "Cabinet d'Avocats Rodrigue NJIKE, Avocats au Barreau du Cameroun",
     founderQuote:
       "Nous considérons le droit comme un instrument de protection, de prévention, de régulation et de résolution des conflits.",
     domainsPreviewTitle: "Nos Domaines d'Expertise",
@@ -183,7 +183,7 @@ export const fr: TranslationBundle = {
     officeAddress: "Yaoundé, Efoulan Pont (face ELECAM Efoulan), République du Cameroun",
     officeHoursLabel: "Disponibilité",
     officeHoursValue: "Lundi – Vendredi : 08h00 – 18h00 · Samedi sur rendez-vous",
-    officeBarLabel: "Cabinet d'Avocats Rodrigue NJIKE, Avocat au Barreau du Cameroun",
+    officeBarLabel: "Cabinet d'Avocats Rodrigue NJIKE, Avocats au Barreau du Cameroun",
     openGoogleMaps: "Localiser sur Google Maps",
     formTitle: "Demande de Consultation Juridique",
     formSubtitle: "Chaque demande est traitée dans le strict respect du secret professionnel.",
