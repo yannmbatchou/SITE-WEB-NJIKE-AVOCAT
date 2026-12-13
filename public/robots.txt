@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ais-pre-xsqs4kgewh5kbyzvqivgb7-301055594791.europe-west2.run.app/sitemap.xml
+Sitemap: https://cabinetrodriguenjike.com/sitemap.xml
