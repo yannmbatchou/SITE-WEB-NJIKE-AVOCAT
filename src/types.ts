@@ -41,6 +41,12 @@ export interface GalleryItem {
   context: string;
 }
 
+export interface EssentialServiceItem {
+  key: 'conseil' | 'assistance' | 'defense' | 'representation';
+  title: string;
+  description: string;
+}
+
 export interface TranslationBundle {
   meta: {
     firmName: string;
@@ -80,6 +86,8 @@ export interface TranslationBundle {
     videoPreviewLabel: string;
   };
   homeSections: {
+    essentialServicesTitle: string;
+    essentialServices: EssentialServiceItem[];
     founderSectionTitle: string;
     founderBadge: string;
     founderQuote: string;
@@ -147,6 +155,7 @@ export interface TranslationBundle {
     officeHoursLabel: string;
     officeHoursValue: string;
     officeBarLabel: string;
+    openGoogleMaps: string;
     formTitle: string;
     formSubtitle: string;
     fieldName: string;

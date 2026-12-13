@@ -28,11 +28,11 @@ export const Navbar: React.FC<NavbarProps> = ({
   const [mobileOpen, setMobileOpen] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
 
-  const navItems: { id: PageId; label: string }[] = [
-    { id: 'home', label: t.nav.home },
-    { id: 'presentation', label: t.nav.presentation },
-    { id: 'services', label: t.nav.services },
-    { id: 'contact', label: t.nav.contact },
+  const navItems: { id: PageId; href: string; label: string }[] = [
+    { id: 'home', href: '/', label: t.nav.home },
+    { id: 'presentation', href: '/presentation', label: t.nav.presentation },
+    { id: 'services', href: '/services', label: t.nav.services },
+    { id: 'contact', href: '/contact', label: t.nav.contact },
   ];
 
   const activeLang = LANGUAGES.find((l) => l.code === language) ?? LANGUAGES[0];
@@ -56,12 +56,15 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header className="sticky top-0 z-40 w-full border-b border-slate-200/80 bg-white/92 backdrop-blur-md transition-colors duration-200 dark:border-slate-800/80 dark:bg-[#080D1F]/92">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6 lg:gap-6 lg:px-8">
         {/* Zone 1: Brand Wordmark */}
-        <button
-          type="button"
-          onClick={() => handleNavClick('home')}
+        <a
+          href="/"
+          onClick={(e) => {
+            e.preventDefault();
+            handleNavClick('home');
+          }}
           className="flex min-w-0 items-center gap-2 text-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25358B] rounded-md sm:shrink-0 sm:gap-3"
         >
-          <span className="flex h-8 w-11 shrink-0 items-center justify-center overflow-hidden rounded border border-slate-200 bg-white px-1 py-0.5 sm:h-9 sm:w-16 dark:border-slate-700">
+          <span className="flex h-8 w-14 shrink-0 items-center justify-center overflow-hidden rounded border border-slate-200 bg-white px-1 py-0.5 sm:h-10 sm:w-24 dark:border-slate-700">
             <img
               src={FIRM_CONTACTS.logoPath}
               alt={t.meta.firmName}
@@ -72,17 +75,21 @@ export const Navbar: React.FC<NavbarProps> = ({
           <span className="font-serif text-[11px] leading-[1.15] font-bold tracking-normal text-[#25358B] dark:text-white min-[400px]:text-xs sm:whitespace-nowrap sm:text-sm sm:tracking-wide lg:text-base xl:text-lg">
             {t.meta.shortBrand}
           </span>
-        </button>
+        </a>
 
         {/* Zone 2: 4 Primary Navigation Links (Desktop) */}
         <nav className="hidden md:flex items-center gap-4 lg:gap-7" aria-label="Navigation principale">
           {navItems.map((item) => {
             const isActive = currentPage === item.id;
             return (
-              <button
+              <a
                 key={item.id}
-                type="button"
-                onClick={() => handleNavClick(item.id)}
+                href={item.href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNavClick(item.id);
+                }}
+                aria-current={isActive ? 'page' : undefined}
                 className={`relative py-2 text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25358B] rounded ${
                   isActive
                     ? 'text-[#25358B] font-semibold dark:text-white'
@@ -97,7 +104,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     className="absolute inset-x-0 -bottom-[1px] h-0.5 bg-[#25358B] dark:bg-[#6B82FF]"
                   />
                 )}
-              </button>
+              </a>
             );
           })}
         </nav>
@@ -209,10 +216,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               {navItems.map((item) => {
                 const isActive = currentPage === item.id;
                 return (
-                  <button
+                  <a
                     key={item.id}
-                    type="button"
-                    onClick={() => handleNavClick(item.id)}
+                    href={item.href}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      handleNavClick(item.id);
+                    }}
+                    aria-current={isActive ? 'page' : undefined}
                     className={`flex w-full items-center justify-between rounded-lg px-3.5 py-3 text-sm font-medium transition-colors ${
                       isActive
                         ? 'bg-[#25358B]/10 text-[#25358B] font-semibold dark:bg-[#25358B]/30 dark:text-white'
@@ -220,16 +231,19 @@ export const Navbar: React.FC<NavbarProps> = ({
                     }`}
                   >
                     <span>{item.label}</span>
-                  </button>
+                  </a>
                 );
               })}
-              <button
-                type="button"
-                onClick={() => handleNavClick('contact')}
+              <a
+                href="/contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNavClick('contact');
+                }}
                 className="mt-2 flex h-11 w-full items-center justify-center rounded-lg bg-[#25358B] px-4 text-sm font-semibold text-white transition-colors hover:bg-[#192463]"
               >
                 {t.nav.bookAppointment}
-              </button>
+              </a>
             </div>
           </motion.nav>
         )}

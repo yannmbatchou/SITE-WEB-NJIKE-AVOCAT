@@ -42,20 +42,23 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, t }) => {
             <ul className="space-y-2.5 text-sm">
               {(
                 [
-                  { id: 'home', label: t.nav.home },
-                  { id: 'presentation', label: t.nav.presentation },
-                  { id: 'services', label: t.nav.services },
-                  { id: 'contact', label: t.nav.contact },
-                ] as { id: PageId; label: string }[]
+                  { id: 'home', href: '/', label: t.nav.home },
+                  { id: 'presentation', href: '/presentation', label: t.nav.presentation },
+                  { id: 'services', href: '/services', label: t.nav.services },
+                  { id: 'contact', href: '/contact', label: t.nav.contact },
+                ] as { id: PageId; href: string; label: string }[]
               ).map((item) => (
                 <li key={item.id}>
-                  <button
-                    type="button"
-                    onClick={() => onNavigate(item.id)}
+                  <a
+                    href={item.href}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigate(item.id);
+                    }}
                     className="transition-colors hover:text-[#25358B] dark:hover:text-white"
                   >
                     {item.label}
-                  </button>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -80,6 +83,17 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, t }) => {
                   className="font-semibold text-[#168C44] hover:underline dark:text-emerald-400"
                 >
                   WhatsApp : {FIRM_CONTACTS.primaryPhoneIntl}
+                </a>
+              </div>
+              <div className="flex items-center gap-2.5 tabular-nums">
+                <MessageCircle className="h-4 w-4 shrink-0 text-[#168C44] dark:text-emerald-400" />
+                <a
+                  href={buildWhatsAppUrl(FIRM_CONTACTS.secondaryWaNumber, t.whatsapp.defaultGreeting)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#168C44] hover:underline dark:text-emerald-400"
+                >
+                  WhatsApp : {FIRM_CONTACTS.secondaryPhoneIntl}
                 </a>
               </div>
               <div className="flex items-center gap-2.5 tabular-nums">

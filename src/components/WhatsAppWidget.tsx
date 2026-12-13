@@ -73,23 +73,35 @@ export const WhatsAppWidget: React.FC<WhatsAppWidgetProps> = ({ t }) => {
                 </div>
               </div>
 
-              {/* Line 2: Call Only */}
-              <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 dark:border-slate-700/80 dark:bg-slate-900/60">
-                <div className="text-xs font-semibold text-slate-800 tabular-nums dark:text-slate-100">
-                  {t.whatsapp.line2Label}
+              {/* Line 2: Call + WhatsApp */}
+              <div className="rounded-xl border border-emerald-200/80 bg-emerald-50/40 p-3 dark:border-emerald-900/60 dark:bg-emerald-950/20">
+                <div className="flex items-center justify-between gap-2 text-xs font-semibold text-slate-800 tabular-nums dark:text-slate-100">
+                  <span>{t.whatsapp.line2Label}</span>
+                  <span className="text-[11px] font-semibold text-[#168C44] dark:text-emerald-400">
+                    WhatsApp
+                  </span>
                 </div>
-                <div className="mt-2.5">
+                <div className="mt-2.5 flex items-center gap-2">
                   <a
                     href={FIRM_CONTACTS.secondaryTelHref}
-                    className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-[#25358B]/25 bg-white px-3 py-2 text-xs font-semibold text-[#25358B] transition-colors hover:bg-[#25358B] hover:text-white dark:border-slate-600 dark:bg-slate-800 dark:text-white dark:hover:bg-[#25358B]"
+                    className="flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-[#25358B]/25 bg-white px-3 py-2 text-xs font-semibold text-[#25358B] transition-colors hover:bg-[#25358B] hover:text-white dark:border-slate-600 dark:bg-slate-800 dark:text-white dark:hover:bg-[#25358B]"
                   >
                     <Phone className="h-3.5 w-3.5" />
                     <span>{t.whatsapp.callAction}</span>
                   </a>
+                  <a
+                    href={buildWhatsAppUrl(FIRM_CONTACTS.secondaryWaNumber, effectiveMessage)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#168C44] px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#127337]"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5" />
+                    <span>{t.whatsapp.messageAction}</span>
+                  </a>
                 </div>
               </div>
 
-              {/* Quick Message Composer -> Sends to 698009881 */}
+              {/* Quick Message Composer -> Sends to primary priority WhatsApp */}
               <div className="pt-1">
                 <div className="flex items-center gap-2">
                   <input
@@ -142,25 +154,43 @@ export const WhatsAppWidget: React.FC<WhatsAppWidgetProps> = ({ t }) => {
           </motion.div>
         )}
 
-        <motion.button
-          type="button"
-          whileHover={{ scale: 1.04 }}
-          whileTap={{ scale: 0.96 }}
-          onClick={() => setIsOpen((prev) => !prev)}
-          aria-label={t.whatsapp.panelTitle}
-          className="flex h-12 items-center gap-2 rounded-full bg-[#168C44] px-3.5 text-white shadow-xl ring-4 ring-white/80 transition-colors hover:bg-[#127337] dark:ring-[#080D1F]/80 sm:h-13 sm:px-4"
-        >
-          {isOpen ? (
-            <X className="h-5 w-5" />
-          ) : (
-            <>
-              <MessageCircle className="h-5 w-5 shrink-0" />
-              <span className="text-xs font-semibold tabular-nums whitespace-nowrap sm:text-sm">
-                WhatsApp · {FIRM_CONTACTS.primaryPhoneDisplay}
-              </span>
-            </>
+        <div className="relative">
+          {!isOpen && (
+            <motion.span
+              aria-hidden="true"
+              animate={{ scale: [1, 1.14, 1], opacity: [0.55, 0, 0.55] }}
+              transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }}
+              className="pointer-events-none absolute -inset-1 rounded-full bg-[#168C44]/40"
+            />
           )}
-        </motion.button>
+          <motion.button
+            type="button"
+            animate={isOpen ? undefined : { y: [0, -3, 0] }}
+            transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            onClick={() => setIsOpen((prev) => !prev)}
+            aria-label={t.whatsapp.panelTitle}
+            className="relative flex h-12 items-center gap-2 rounded-full bg-[#168C44] px-3.5 text-white shadow-xl ring-4 ring-white/80 transition-colors hover:bg-[#127337] dark:ring-[#080D1F]/80 sm:h-13 sm:px-4"
+          >
+            {isOpen ? (
+              <X className="h-5 w-5" />
+            ) : (
+              <>
+                <motion.span
+                  animate={{ rotate: [0, -10, 10, -6, 6, 0] }}
+                  transition={{ duration: 2.6, repeat: Infinity, repeatDelay: 1.5, ease: 'easeInOut' }}
+                  className="inline-flex shrink-0"
+                >
+                  <MessageCircle className="h-5 w-5" />
+                </motion.span>
+                <span className="text-xs font-semibold tabular-nums whitespace-nowrap sm:text-sm">
+                  WhatsApp · {FIRM_CONTACTS.primaryPhoneDisplay}
+                </span>
+              </>
+            )}
+          </motion.button>
+        </div>
       </div>
     </div>
   );

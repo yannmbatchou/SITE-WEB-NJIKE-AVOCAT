@@ -12,8 +12,19 @@ import { ContactPage } from './pages/ContactPage';
 
 const VALID_PAGES: PageId[] = ['home', 'presentation', 'services', 'contact'];
 
-function getInitialPage(): PageId {
-  const hash = window.location.hash.replace('#', '') as PageId;
+const PAGE_PATHS: Record<PageId, string> = {
+  home: '/',
+  presentation: '/presentation',
+  services: '/services',
+  contact: '/contact',
+};
+
+function getPageFromLocation(): PageId {
+  const path = window.location.pathname.replace(/\/+$/, '').toLowerCase();
+  if (path === '/presentation') return 'presentation';
+  if (path === '/services') return 'services';
+  if (path === '/contact') return 'contact';
+  const hash = window.location.hash.replace('#', '').toLowerCase() as PageId;
   return VALID_PAGES.includes(hash) ? hash : 'home';
 }
 
@@ -38,7 +49,7 @@ function getInitialTheme(): ThemeMode {
 }
 
 export default function App() {
-  const [currentPage, setCurrentPage] = useState<PageId>(getInitialPage);
+  const [currentPage, setCurrentPage] = useState<PageId>(getPageFromLocation);
   const [language, setLanguage] = useState<LanguageCode>(getInitialLanguage);
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
   const [selectedDomainId, setSelectedDomainId] = useState<string | undefined>(undefined);
@@ -61,7 +72,7 @@ export default function App() {
     }
   }, [theme]);
 
-  // Sync document language and RTL/LTR direction
+  // Sync document language, direction, and dynamic SEO tags
   useEffect(() => {
     document.documentElement.lang = language;
     document.documentElement.dir = langMeta.dir;
@@ -70,23 +81,62 @@ export default function App() {
     } catch {
       // ignore
     }
-  }, [language, langMeta.dir]);
 
-  // Sync URL hash navigation
-  useEffect(() => {
-    const onHashChange = () => {
-      const next = getInitialPage();
-      setCurrentPage(next);
+    const pageTitles: Record<PageId, string> = {
+      home: `${t.meta.firmName} — ${t.meta.barAssociation}`,
+      presentation: `${t.nav.presentation} | ${t.meta.firmName}`,
+      services: `${t.nav.services} | ${t.meta.firmName}`,
+      contact: `${t.nav.contact} | ${t.meta.firmName}`,
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+
+    const pageDescriptions: Record<PageId, string> = {
+      home: `${t.meta.firmName}, ${t.meta.barAssociation}. ${t.meta.fourPillars} — ${t.meta.location}.`,
+      presentation: t.presentation.heroSubtitle,
+      services: t.services.heroSubtitle,
+      contact: t.contact.heroSubtitle,
+    };
+
+    const activeTitle = pageTitles[currentPage];
+    const activeDesc = pageDescriptions[currentPage];
+    const canonicalUrl = `${window.location.origin}${PAGE_PATHS[currentPage]}`;
+
+    document.title = activeTitle;
+
+    const setMetaContent = (selector: string, content: string) => {
+      const el = document.querySelector(selector);
+      if (el) el.setAttribute('content', content);
+    };
+
+    setMetaContent('meta[name="description"]', activeDesc);
+    setMetaContent('meta[property="og:title"]', activeTitle);
+    setMetaContent('meta[property="og:description"]', activeDesc);
+    setMetaContent('meta[property="og:url"]', canonicalUrl);
+    setMetaContent('meta[name="twitter:title"]', activeTitle);
+    setMetaContent('meta[name="twitter:description"]', activeDesc);
+
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) canonicalEl.setAttribute('href', canonicalUrl);
+  }, [language, langMeta.dir, currentPage, t]);
+
+  // Sync URL path & browser back/forward navigation
+  useEffect(() => {
+    const onLocationChange = () => {
+      setCurrentPage(getPageFromLocation());
+    };
+    window.addEventListener('popstate', onLocationChange);
+    window.addEventListener('hashchange', onLocationChange);
+    return () => {
+      window.removeEventListener('popstate', onLocationChange);
+      window.removeEventListener('hashchange', onLocationChange);
+    };
   }, []);
 
   const handleNavigate = (page: PageId, domainId?: string) => {
     setSelectedDomainId(domainId);
     setCurrentPage(page);
-    if (window.location.hash !== `#${page}`) {
-      window.location.hash = page;
+    const targetPath = PAGE_PATHS[page];
+    if (window.location.pathname !== targetPath || window.location.hash) {
+      window.history.pushState({ page }, '', targetPath);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };

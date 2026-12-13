@@ -8,7 +8,6 @@ import {
   Pause,
   Play,
   Scale,
-  ShieldAlert,
   Volume2,
   VolumeX,
   X,
@@ -76,7 +75,7 @@ export const PresentationPage: React.FC<PresentationPageProps> = ({ t, onNavigat
           muted
           playsInline
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover opacity-25 blur-md"
+          className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover opacity-20"
         />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#080D1F]/92 via-[#131C4D]/82 to-[#080D1F]/95" />
 
@@ -160,11 +159,6 @@ export const PresentationPage: React.FC<PresentationPageProps> = ({ t, onNavigat
                     <span>01:28 · Bureau de Maître NJIKE</span>
                   </button>
                 </div>
-              </div>
-
-              <div className="flex items-center gap-2 text-xs text-slate-300">
-                <ShieldAlert className="h-4 w-4 shrink-0 text-blue-300" />
-                <span>{t.presentation.privacyNote}</span>
               </div>
             </motion.div>
 

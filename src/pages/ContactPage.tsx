@@ -3,6 +3,7 @@ import {
   Check,
   Clock,
   Copy,
+  ExternalLink,
   MapPin,
   MessageCircle,
   Phone,
@@ -166,6 +167,15 @@ export const ContactPage: React.FC<ContactPageProps> = ({ t, initialDomainId }) 
                       <Phone className="h-3.5 w-3.5" />
                       <span>{t.contact.callNow}</span>
                     </a>
+                    <a
+                      href={buildWhatsAppUrl(FIRM_CONTACTS.secondaryWaNumber, t.whatsapp.defaultGreeting)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#168C44] px-3 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#127337] whitespace-nowrap"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" />
+                      <span>{t.contact.chatWhatsApp}</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -203,6 +213,22 @@ export const ContactPage: React.FC<ContactPageProps> = ({ t, initialDomainId }) 
                     <Scale className="mt-0.5 h-4 w-4 shrink-0 text-[#25358B] dark:text-[#8CA2FF]" />
                     <span>{t.contact.officeBarLabel}</span>
                   </div>
+                </div>
+
+                {/* Compact Google Maps Link Row */}
+                <div className="border-t border-slate-200 pt-4 dark:border-slate-800">
+                  <a
+                    href={FIRM_CONTACTS.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-between gap-3 rounded-xl border border-[#25358B]/20 bg-slate-50 px-4 py-2.5 text-xs font-semibold text-[#25358B] transition-colors hover:border-[#25358B] hover:bg-[#25358B] hover:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-[#8CA2FF] dark:hover:border-[#6B82FF] dark:hover:bg-[#25358B] dark:hover:text-white"
+                  >
+                    <span className="flex items-center gap-2">
+                      <MapPin className="h-3.5 w-3.5 shrink-0" />
+                      <span>{t.contact.openGoogleMaps}</span>
+                    </span>
+                    <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -328,16 +354,32 @@ export const ContactPage: React.FC<ContactPageProps> = ({ t, initialDomainId }) 
                   </div>
 
                   <div className="pt-2">
-                    <a
-                      ref={whatsappLinkRef}
-                      href={buildWhatsAppUrl(FIRM_CONTACTS.primaryWaNumber, formattedWhatsAppPayload)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex h-12 items-center gap-2 rounded-xl bg-[#168C44] px-6 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#127337]"
-                    >
-                      <MessageCircle className="h-4 w-4" />
-                      <span>{t.contact.sendViaWhatsApp}</span>
-                    </a>
+                    <div className="relative inline-block">
+                      <motion.span
+                        aria-hidden="true"
+                        animate={{ scale: [1, 1.04, 1], opacity: [0.45, 0, 0.45] }}
+                        transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }}
+                        className="pointer-events-none absolute -inset-1 rounded-xl bg-[#168C44]/35"
+                      />
+                      <motion.a
+                        ref={whatsappLinkRef}
+                        href={buildWhatsAppUrl(FIRM_CONTACTS.primaryWaNumber, formattedWhatsAppPayload)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ scale: 1.03 }}
+                        whileTap={{ scale: 0.97 }}
+                        className="relative inline-flex h-12 items-center gap-2.5 rounded-xl bg-[#168C44] px-6 text-sm font-semibold text-white shadow-md transition-colors hover:bg-[#127337]"
+                      >
+                        <motion.span
+                          animate={{ rotate: [0, -12, 12, -8, 8, 0] }}
+                          transition={{ duration: 2.4, repeat: Infinity, repeatDelay: 1.4, ease: 'easeInOut' }}
+                          className="inline-flex shrink-0"
+                        >
+                          <MessageCircle className="h-4 w-4" />
+                        </motion.span>
+                        <span>{t.contact.sendViaWhatsApp}</span>
+                      </motion.a>
+                    </div>
                   </div>
                 </form>
             </motion.div>

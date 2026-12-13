@@ -2,8 +2,11 @@ import React, { useEffect, useState } from 'react';
 import {
   ArrowRight,
   CheckCircle2,
+  Handshake,
+  Landmark,
   Play,
   Scale,
+  Shield,
   ShieldCheck,
   Users,
 } from 'lucide-react';
@@ -26,12 +29,14 @@ const HERO_SLIDES = [
 ];
 
 const FOUNDER_LEFT_SLIDES = [
+  '/assets/processed/home_robe_cutout_front.jpg',
   '/assets/processed/clean_14_supreme.jpg',
   '/assets/processed/home_robe_courtyard.jpg',
   '/assets/processed/clean_13_culture.jpg',
 ];
 
 const FOUNDER_RIGHT_SLIDES = [
+  '/assets/processed/home_robe_cutout_side.jpg',
   '/assets/processed/home_veste_noir.jpg',
   '/assets/processed/home_grey_suit.jpg',
   '/assets/processed/clean_22_palms.jpg',
@@ -71,8 +76,6 @@ export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {
                 {/* Unboxed metadata kicker */}
                 <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#25358B] dark:text-[#8CA2FF]">
                   <span>{t.meta.brochureLabel}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>{t.meta.location}</span>
                 </div>
 
                 {/* Main Institutional Headline */}
@@ -215,6 +218,54 @@ export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 1B. FOUR ESSENTIAL SERVICES HORIZONTAL FRAMES */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mb-6 flex items-center justify-between gap-4">
+          <h2 className="font-serif text-2xl font-semibold text-slate-900 dark:text-white sm:text-3xl">
+            {t.homeSections.essentialServicesTitle}
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {t.homeSections.essentialServices.map((service, idx) => {
+            const IconComponent =
+              service.key === 'conseil'
+                ? Scale
+                : service.key === 'assistance'
+                ? Handshake
+                : service.key === 'defense'
+                ? Shield
+                : Landmark;
+            return (
+              <motion.button
+                key={service.key}
+                type="button"
+                onClick={() => onNavigate('services')}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: '-40px' }}
+                transition={{ duration: 0.35, delay: idx * 0.06 }}
+                className="group flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 text-start shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#25358B]/50 hover:shadow-md dark:border-slate-800 dark:bg-[#0E1530] dark:hover:border-[#6B82FF]/50"
+              >
+                <div className="flex flex-col items-start gap-4">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#25358B]/10 text-[#25358B] transition-colors group-hover:bg-[#25358B] group-hover:text-white dark:bg-[#25358B]/30 dark:text-[#8CA2FF] dark:group-hover:bg-[#3348B8] dark:group-hover:text-white">
+                    <IconComponent className="h-6 w-6" />
+                  </div>
+                  <div className="space-y-1.5">
+                    <h3 className="font-serif text-xl font-semibold text-slate-900 transition-colors group-hover:text-[#25358B] dark:text-white dark:group-hover:text-[#8CA2FF]">
+                      {service.title}
+                    </h3>
+                    <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                      {service.description}
+                    </p>
+                  </div>
+                </div>
+              </motion.button>
+            );
+          })}
         </div>
       </section>
 
