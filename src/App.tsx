@@ -98,7 +98,7 @@ export default function App() {
 
     const activeTitle = pageTitles[currentPage];
     const activeDesc = pageDescriptions[currentPage];
-    const canonicalUrl = `${window.location.origin}${PAGE_PATHS[currentPage]}`;
+    const canonicalUrl = `https://cabinetrodriguenjike.com${PAGE_PATHS[currentPage]}`;
 
     document.title = activeTitle;
 
