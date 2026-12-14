@@ -30,6 +30,7 @@ export const zh: TranslationBundle = {
     closeMenu: "关闭菜单",
   },
   hero: {
+    subtitle: "位于雅温得（Efoulan Pont）的喀麦隆及国际律师事务所 — 法律咨询、协助、辩护与出庭代理。",
     primaryCta: "预约法律咨询",
     secondaryCta: "浏览专业领域",
     statDomains: "09",
@@ -182,10 +183,22 @@ export const zh: TranslationBundle = {
     defaultGreeting: "您好，Rodrigue NJIKE 律师，我想咨询相关法律事宜。",
   },
   footer: {
+    brandSummary: "雅温得与喀麦隆执业律师事务所 — 面向喀麦隆、OHADA 区域及国际客户的专业法律服务。法律咨询 · 协助 · 辩护 · 代理。",
     rights: "罗德里格·恩吉克律师事务所 版权所有。",
     navigationTitle: "页面导航",
     contactsTitle: "联系方式",
     confidentialityNotice: "严格遵循喀麦隆律师公会职业道德规范执业。",
+  },
+  seo: {
+    keywords: "雅温得律师, 喀麦隆律师, 国际律师, 雅温得律师事务所, 喀麦隆律师事务所, Rodrigue NJIKE, OHADA 法律",
+    homeTitle: "罗德里格·恩吉克律师事务所 | 雅温得及喀麦隆国际律师",
+    homeDescription: "位于雅温得（Efoulan Pont）的喀麦隆及国际律师事务所。Rodrigue NJIKE 律师为您提供 OHADA 商法、不动产法及诉讼辩护服务。",
+    presentationTitle: "雅温得与喀麦隆律师事务所简介 | Rodrigue NJIKE 律师",
+    presentationDescription: "了解罗德里格·恩吉克律师事务所的执业愿景、办案流程以及在喀麦隆与国际法律事务中的专业实力。",
+    servicesTitle: "专业领域 · 雅温得与喀麦隆国际律师 | NJIKE 律所",
+    servicesDescription: "雅温得及国际律师事务所业务涵盖 OHADA 商法、土地房产纠纷、刑事辩护、企业法务及民事诉讼。",
+    contactTitle: "联系雅温得律师事务所 | Rodrigue NJIKE 律师",
+    contactDescription: "预约雅温得律师咨询（Efoulan Pont，ELECAM 对面）：+237 699 67 86 77 / +237 676 00 71 01。",
   },
   content: {
     values: [

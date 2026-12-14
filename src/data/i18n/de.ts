@@ -30,6 +30,8 @@ export const de: TranslationBundle = {
     closeMenu: "Menü schließen",
   },
   hero: {
+    subtitle:
+      "Anwaltskanzlei in Yaoundé (Efoulan Pont) und Kamerun mit internationaler Ausrichtung — Beratung, Beistand, Verteidigung und Vertretung.",
     primaryCta: "Beratung anfragen",
     secondaryCta: "Rechtsgebiete entdecken",
     statDomains: "09",
@@ -198,10 +200,28 @@ export const de: TranslationBundle = {
     defaultGreeting: "Guten Tag Maître Rodrigue NJIKE, ich möchte eine Rechtsberatung anfragen.",
   },
   footer: {
+    brandSummary:
+      "Anwaltskanzlei in Yaoundé und Kamerun — International tätige Rechtsanwälte für kamerunisches Recht, OHADA-Recht und grenzüberschreitende Mandate.",
     rights: "Anwaltskanzlei Rodrigue NJIKE. Alle Rechte vorbehalten.",
     navigationTitle: "Navigation",
     contactsTitle: "Kontakt",
     confidentialityNotice: "Zugelassen nach den Standesregeln der Rechtsanwaltskammer Kamerun.",
+  },
+  seo: {
+    keywords:
+      "Rechtsanwalt Yaoundé, Rechtsanwalt Kamerun, Internationale Anwaltskanzlei Kamerun, Kanzlei Yaoundé, Rodrigue NJIKE, OHADA-Recht",
+    homeTitle: "Anwaltskanzlei Rodrigue NJIKE | Rechtsanwalt in Yaoundé, Kamerun",
+    homeDescription:
+      "Anwaltskanzlei in Yaoundé (Efoulan Pont) und Kamerun mit internationaler Praxis. Maître Rodrigue NJIKE: Rechtsberatung, Prozessführung und OHADA-Recht.",
+    presentationTitle: "Kanzlei in Yaoundé & Kamerun | Maître Rodrigue NJIKE",
+    presentationDescription:
+      "Lernen Sie die Anwaltskanzlei Rodrigue NJIKE in Yaoundé, Kamerun kennen: Vision, Arbeitsweise und internationale Rechtsvertretung.",
+    servicesTitle: "Rechtsgebiete · Anwalt in Yaoundé & Kamerun | Kanzlei NJIKE",
+    servicesDescription:
+      "Internationale Kanzlei in Yaoundé, Kamerun: OHADA-Wirtschaftsrecht, Immobilienrecht, Strafrecht, Arbeitsrecht und Unternehmensberatung.",
+    contactTitle: "Kontakt · Anwaltskanzlei in Yaoundé (Efoulan Pont) | Rodrigue NJIKE",
+    contactDescription:
+      "Vereinbaren Sie einen Termin in Yaoundé (Efoulan Pont, gegenüber ELECAM Efoulan): +237 699 67 86 77 / +237 676 00 71 01.",
   },
   content: {
     values: [

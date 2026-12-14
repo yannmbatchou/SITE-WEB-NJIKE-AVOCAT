@@ -30,6 +30,8 @@ export const fr: TranslationBundle = {
     closeMenu: "Fermer le menu",
   },
   hero: {
+    subtitle:
+      "Cabinet d'avocats à Yaoundé (Efoulan Pont) et Cabinet d'avocats au Cameroun à dimension internationale — Conseil, Assistance, Défense et Représentation.",
     primaryCta: "Solliciter une consultation",
     secondaryCta: "Découvrir nos expertises",
     statDomains: "09",
@@ -97,8 +99,8 @@ export const fr: TranslationBundle = {
     privacyNote: "Respect de la confidentialité : les tiers apparaissant dans nos locaux ou lors de nos événements sont floutés.",
     section1Title: "1. Présentation du Cabinet",
     section1Paragraphs: [
-      "Le Cabinet d'Avocats Rodrigue NJIKE, établi à Yaoundé, au Cameroun, est une structure professionnelle dédiée au conseil juridique, à l'assistance, à la défense et à la représentation des personnes physiques et morales.",
-      "Le Cabinet accompagne une clientèle diversifiée composée de particuliers, d'entreprises, de sociétés commerciales, d'investisseurs, d'opérateurs économiques et d'institutions, dans la gestion de leurs problématiques juridiques et judiciaires.",
+      "Le Cabinet d'Avocats Rodrigue NJIKE, cabinet d'avocats à Yaoundé (Efoulan Pont), est un cabinet d'avocats au Cameroun et un cabinet d'avocats international dédié au conseil juridique, à l'assistance, à la défense et à la représentation des personnes physiques et morales.",
+      "Dirigé par Maître Rodrigue NJIKE, Avocat à Yaoundé, Avocat au Cameroun et Avocat international inscrit au Barreau du Cameroun, le Cabinet accompagne une clientèle diversifiée de particuliers, d'entreprises, de sociétés commerciales, d'investisseurs et d'institutions au Cameroun, dans l'espace OHADA et à l'international.",
       "Il intervient dans plusieurs branches du droit, avec une expertise particulière en contentieux judiciaire, droit foncier et immobilier, droit pénal, droit des affaires, droit des sociétés et droit OHADA.",
       "Au-delà du traitement des différends, le Cabinet développe une approche préventive du droit, orientée vers la sécurisation des opérations juridiques, la maîtrise des risques et la protection durable des intérêts de ses clients.",
       "Chaque dossier fait l'objet d'une analyse juridique approfondie, d'une stratégie adaptée et d'un suivi rigoureux, dans le respect des règles déontologiques de la profession d'Avocat.",
@@ -172,7 +174,7 @@ export const fr: TranslationBundle = {
   contact: {
     heroTitle: "Contacter le Cabinet",
     heroSubtitle:
-      "Échangez directement avec le Cabinet d'Avocats Rodrigue NJIKE à Yaoundé par téléphone, WhatsApp ou via notre formulaire de consultation.",
+      "Échangez directement avec notre cabinet d'avocats à Yaoundé (Efoulan Pont, face ELECAM Efoulan) — Maître Rodrigue NJIKE, Avocat au Cameroun et Avocat international, vous répond par téléphone, WhatsApp ou formulaire.",
     directLinesTitle: "Lignes Directes & Assistance Rapide",
     directLinesSubtitle: "Appelez-nous directement ou initiez une conversation WhatsApp pour une prise en charge rapide.",
     callNow: "Appeler maintenant",
@@ -223,10 +225,28 @@ export const fr: TranslationBundle = {
     defaultGreeting: "Bonjour Maître Rodrigue NJIKE, je souhaite solliciter un conseil juridique.",
   },
   footer: {
+    brandSummary:
+      "Cabinet d'avocats à Yaoundé et au Cameroun — Avocats à Yaoundé intervenant au Cameroun, dans l'espace OHADA et à l'international. Conseil · Assistance · Défense · Représentation.",
     rights: "Cabinet d'Avocats Rodrigue NJIKE. Tous droits réservés.",
     navigationTitle: "Navigation",
     contactsTitle: "Coordonnées",
     confidentialityNotice: "Exercice conforme aux règles déontologiques du Barreau du Cameroun.",
+  },
+  seo: {
+    keywords:
+      "Avocats à Yaoundé, Avocat à Yaoundé, Avocat au Cameroun, Avocat international, Cabinet d'avocats à Yaoundé, Cabinet d'avocats au Cameroun, Cabinet d'avocats international, Rodrigue NJIKE, Cabinet Rodrigue NJIKE, Cabinet d'Avocats Rodrigue NJIKE, Maître Rodrigue NJIKE, Efoulan Pont, Droit OHADA, Droit foncier Cameroun, Droit pénal, Droit des affaires",
+    homeTitle: "Cabinet d'Avocats Rodrigue NJIKE | Avocat à Yaoundé, Cameroun & International",
+    homeDescription:
+      "Cabinet d'avocats à Yaoundé (Efoulan Pont) et au Cameroun, Cabinet d'avocats international. Maître Rodrigue NJIKE, Avocat à Yaoundé, Avocat au Cameroun et Avocat international.",
+    presentationTitle: "Cabinet d'avocats à Yaoundé & au Cameroun | Maître Rodrigue NJIKE",
+    presentationDescription:
+      "Découvrez le Cabinet d'Avocats Rodrigue NJIKE, cabinet d'avocats à Yaoundé et cabinet d'avocats international : vision, méthode et défense au Barreau du Cameroun.",
+    servicesTitle: "Expertises · Avocat à Yaoundé, Cameroun & International | Cabinet NJIKE",
+    servicesDescription:
+      "Avocats à Yaoundé et Avocat international : droit OHADA, droit foncier au Cameroun, droit pénal, droit des affaires, contentieux civil et conseil aux entreprises.",
+    contactTitle: "Contacter notre Cabinet d'avocats à Yaoundé (Efoulan Pont) | Rodrigue NJIKE",
+    contactDescription:
+      "Prenez rendez-vous avec votre Avocat à Yaoundé et Avocat au Cameroun à Efoulan Pont (face ELECAM Efoulan) : +237 699 67 86 77 / +237 676 00 71 01.",
   },
   content: {
     values: [

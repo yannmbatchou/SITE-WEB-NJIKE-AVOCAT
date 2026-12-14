@@ -186,7 +186,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ t, initialDomainId }) 
               <div className="flex items-center justify-center overflow-hidden bg-slate-100 dark:bg-slate-950">
                 <img
                   src="/assets/processed/clean_4_contact_full.jpg"
-                  alt={t.meta.founderName}
+                  alt={`${t.meta.founderName} — ${t.meta.firmName} (${t.meta.location})`}
                   referrerPolicy="no-referrer"
                   className="h-auto w-full object-contain"
                 />

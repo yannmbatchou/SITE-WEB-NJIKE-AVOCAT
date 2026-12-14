@@ -253,7 +253,7 @@ export const PresentationPage: React.FC<PresentationPageProps> = ({ t, onNavigat
               <div className="mt-8 flex items-center gap-4 border-t border-slate-200 pt-6 dark:border-slate-800">
                 <img
                   src="/assets/processed/founder_bust.jpg"
-                  alt={t.meta.founderName}
+                  alt={`${t.meta.founderName} — ${t.meta.barAssociation}`}
                   referrerPolicy="no-referrer"
                   className="h-24 w-20 shrink-0 rounded-xl border border-slate-200 bg-white object-cover object-top dark:border-slate-700"
                 />

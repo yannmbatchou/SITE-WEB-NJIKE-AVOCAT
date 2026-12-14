@@ -30,6 +30,8 @@ export const es: TranslationBundle = {
     closeMenu: "Cerrar menú",
   },
   hero: {
+    subtitle:
+      "Bufete de abogados en Yaundé (Efoulan Pont) y Camerún con proyección internacional — Asesoría, Asistencia, Defensa y Representación.",
     primaryCta: "Solicitar una consulta",
     secondaryCta: "Descubrir áreas de práctica",
     statDomains: "09",
@@ -222,10 +224,28 @@ export const es: TranslationBundle = {
     defaultGreeting: "Hola Maître Rodrigue NJIKE, deseo solicitar asesoría jurídica.",
   },
   footer: {
+    brandSummary:
+      "Bufete de abogados en Yaundé y Camerún — Abogados internacionales para asuntos nacionales, OHADA y transfronterizos. Asesoría · Asistencia · Defensa · Representación.",
     rights: "Bufete de Abogados Rodrigue NJIKE. Todos los derechos reservados.",
     navigationTitle: "Navegación",
     contactsTitle: "Contacto",
     confidentialityNotice: "Ejercicio conforme a las normas deontológicas del Colegio de Abogados de Camerún.",
+  },
+  seo: {
+    keywords:
+      "Abogados en Yaundé, Abogado en Camerún, Abogado internacional, Bufete de abogados en Yaundé, Bufete de abogados en Camerún, Rodrigue NJIKE, Derecho OHADA",
+    homeTitle: "Bufete de Abogados Rodrigue NJIKE | Abogado en Yaundé, Camerún",
+    homeDescription:
+      "Bufete de abogados en Yaundé y Camerún con práctica internacional. Maître Rodrigue NJIKE, Abogado del Colegio de Camerún: Asesoría, Defensa y Derecho OHADA.",
+    presentationTitle: "Bufete en Yaundé y Camerún | Maître Rodrigue NJIKE",
+    presentationDescription:
+      "Conozca el Bufete de Abogados Rodrigue NJIKE en Yaundé, Camerún: visión, método jurídico y defensa ante tribunales nacionales e internacionales.",
+    servicesTitle: "Servicios · Abogado en Yaundé, Camerún e Internacional | Bufete NJIKE",
+    servicesDescription:
+      "Bufete internacional en Yaundé, Camerún: derecho empresarial OHADA, derecho inmobiliario, derecho penal, litigios civiles y asesoría corporativa.",
+    contactTitle: "Contactar con nuestro Bufete en Yaundé | Rodrigue NJIKE",
+    contactDescription:
+      "Solicite cita con su Abogado en Yaundé y Camerún en Efoulan Pont (frente a ELECAM Efoulan): +237 699 67 86 77 / +237 676 00 71 01.",
   },
   content: {
     values: [

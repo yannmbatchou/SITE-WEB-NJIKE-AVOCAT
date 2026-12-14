@@ -83,17 +83,17 @@ export default function App() {
     }
 
     const pageTitles: Record<PageId, string> = {
-      home: `${t.meta.firmName} — ${t.meta.barAssociation}`,
-      presentation: `${t.nav.presentation} | ${t.meta.firmName}`,
-      services: `${t.nav.services} | ${t.meta.firmName}`,
-      contact: `${t.nav.contact} | ${t.meta.firmName}`,
+      home: t.seo.homeTitle,
+      presentation: t.seo.presentationTitle,
+      services: t.seo.servicesTitle,
+      contact: t.seo.contactTitle,
     };
 
     const pageDescriptions: Record<PageId, string> = {
-      home: `${t.meta.firmName}, ${t.meta.barAssociation}. ${t.meta.fourPillars} — ${t.meta.location}.`,
-      presentation: t.presentation.heroSubtitle,
-      services: t.services.heroSubtitle,
-      contact: t.contact.heroSubtitle,
+      home: t.seo.homeDescription,
+      presentation: t.seo.presentationDescription,
+      services: t.seo.servicesDescription,
+      contact: t.seo.contactDescription,
     };
 
     const activeTitle = pageTitles[currentPage];
@@ -108,6 +108,7 @@ export default function App() {
     };
 
     setMetaContent('meta[name="description"]', activeDesc);
+    setMetaContent('meta[name="keywords"]', t.seo.keywords);
     setMetaContent('meta[property="og:title"]', activeTitle);
     setMetaContent('meta[property="og:description"]', activeDesc);
     setMetaContent('meta[property="og:url"]', canonicalUrl);

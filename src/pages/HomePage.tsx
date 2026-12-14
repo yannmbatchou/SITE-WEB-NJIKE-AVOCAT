@@ -88,7 +88,7 @@ export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {
                 </h1>
 
                 <p className="max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
-                  {t.meta.firmName} — {t.meta.fourPillars}.
+                  {t.hero.subtitle}
                 </p>
 
                 {/* Primary & Secondary Actions */}
@@ -143,7 +143,7 @@ export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {
                   <motion.img
                     key={HERO_SLIDES[activeSlide]}
                     src={HERO_SLIDES[activeSlide]}
-                    alt={t.meta.founderName}
+                    alt={`${t.meta.founderName} — ${t.meta.barAssociation} (${t.meta.location})`}
                     referrerPolicy="no-referrer"
                     initial={{ opacity: 0, scale: 1.06 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -279,7 +279,7 @@ export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {
                   <motion.img
                     key={FOUNDER_LEFT_SLIDES[founderSlide]}
                     src={FOUNDER_LEFT_SLIDES[founderSlide]}
-                    alt={t.meta.founderName}
+                    alt={`${t.meta.founderName} — ${t.meta.barAssociation}`}
                     referrerPolicy="no-referrer"
                     initial={{ opacity: 0, scale: 1.04 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -294,7 +294,7 @@ export const HomePage: React.FC<HomePageProps> = ({ t, onNavigate }) => {
                   <motion.img
                     key={FOUNDER_RIGHT_SLIDES[founderSlide]}
                     src={FOUNDER_RIGHT_SLIDES[founderSlide]}
-                    alt={t.meta.founderName}
+                    alt={`${t.meta.founderName} — ${t.meta.firmName}`}
                     referrerPolicy="no-referrer"
                     initial={{ opacity: 0, scale: 1.04 }}
                     animate={{ opacity: 1, scale: 1 }}

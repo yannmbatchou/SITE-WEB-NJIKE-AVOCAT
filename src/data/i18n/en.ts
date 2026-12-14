@@ -30,6 +30,8 @@ export const en: TranslationBundle = {
     closeMenu: "Close navigation menu",
   },
   hero: {
+    subtitle:
+      "Law firm in Yaoundé (Efoulan Pont) and Cameroon with international reach — Counsel, Assistance, Defense, and Representation.",
     primaryCta: "Request a Consultation",
     secondaryCta: "Explore Practice Areas",
     statDomains: "09",
@@ -223,10 +225,28 @@ export const en: TranslationBundle = {
     defaultGreeting: "Hello Maître Rodrigue NJIKE, I would like to request legal advice.",
   },
   footer: {
+    brandSummary:
+      "Law firm in Yaoundé and Cameroon — International lawyers handling domestic, OHADA, and cross-border mandates. Counsel · Assistance · Defense · Representation.",
     rights: "Rodrigue NJIKE Law Firm. All rights reserved.",
     navigationTitle: "Navigation",
     contactsTitle: "Direct Contacts",
     confidentialityNotice: "Practicing in accordance with the ethical rules of the Cameroon Bar Association.",
+  },
+  seo: {
+    keywords:
+      "Lawyers in Yaoundé, Lawyer in Cameroon, International Lawyer Cameroon, Law Firm in Yaoundé, Law Firm in Cameroon, International Law Firm Cameroon, Rodrigue NJIKE, OHADA Law, Real Estate Law Cameroon",
+    homeTitle: "Rodrigue NJIKE Law Firm | Lawyer in Yaoundé, Cameroon & International",
+    homeDescription:
+      "Law firm in Yaoundé (Efoulan Pont) and Cameroon with international practice. Maître Rodrigue NJIKE, Attorney at the Cameroon Bar: Counsel, Defense & OHADA Law.",
+    presentationTitle: "About the Law Firm in Yaoundé & Cameroon | Maître Rodrigue NJIKE",
+    presentationDescription:
+      "Discover Rodrigue NJIKE Law Firm in Yaoundé, Cameroon: our vision, courtroom advocacy, international practice, and structured legal methodology.",
+    servicesTitle: "Practice Areas · Lawyer in Yaoundé & Cameroon | Rodrigue NJIKE Law Firm",
+    servicesDescription:
+      "International law firm in Yaoundé, Cameroon: OHADA business law, land & real estate litigation, criminal defense, corporate advisory, and civil litigation.",
+    contactTitle: "Contact Our Law Firm in Yaoundé, Cameroon | Rodrigue NJIKE",
+    contactDescription:
+      "Book a consultation with Maître Rodrigue NJIKE in Yaoundé (Efoulan Pont, opposite ELECAM Efoulan): +237 699 67 86 77 / +237 676 00 71 01.",
   },
   content: {
     values: [

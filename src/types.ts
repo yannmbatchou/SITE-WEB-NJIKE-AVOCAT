@@ -73,6 +73,7 @@ export interface TranslationBundle {
     closeMenu: string;
   };
   hero: {
+    subtitle: string;
     primaryCta: string;
     secondaryCta: string;
     statDomains: string;
@@ -187,10 +188,22 @@ export interface TranslationBundle {
     defaultGreeting: string;
   };
   footer: {
+    brandSummary: string;
     rights: string;
     navigationTitle: string;
     contactsTitle: string;
     confidentialityNotice: string;
+  };
+  seo: {
+    keywords: string;
+    homeTitle: string;
+    homeDescription: string;
+    presentationTitle: string;
+    presentationDescription: string;
+    servicesTitle: string;
+    servicesDescription: string;
+    contactTitle: string;
+    contactDescription: string;
   };
   content: {
     values: ValueItem[];
