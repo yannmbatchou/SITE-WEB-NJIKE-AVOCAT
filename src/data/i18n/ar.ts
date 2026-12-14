@@ -120,9 +120,8 @@ export const ar: TranslationBundle = {
       { src: "/assets/processed/clean_13_culture.jpg", caption: "الجذور الثقافية والحضور في الكاميرون", context: "الهوية والقرب من المجتمع" },
     ],
     conferenceTitle: "المداخلات والندوات القانونية",
-    conferenceSubtitle:
-      "الأستاذ رودريغ نجيكي متحدثاً حول المنازعات العقارية في الكاميرون ودقة الحجة القانونية.",
-    conferenceCaption: "مداخلة حول السند العقاري المشتق وصياغة الدفوع القانونية.",
+    conferenceSubtitle: "كلمة الأستاذ رودريغ نجيكي أمام زملائه المحامين.",
+    conferenceCaption: "",
     methodTitle: "6. مقاربتنا ومنهجية العمل",
     methodSubtitle: "يعتمد المكتب منهجية منظمة تقوم على الإصغاء والتحليل والاستراتيجية والمتابعة.",
     commitmentsTitle: "7. التزاماتنا تجاه عملائنا",

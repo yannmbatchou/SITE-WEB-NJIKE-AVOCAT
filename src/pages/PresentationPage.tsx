@@ -332,9 +332,11 @@ export const PresentationPage: React.FC<PresentationPageProps> = ({ t, onNavigat
             <p className="text-base leading-relaxed text-slate-600 dark:text-slate-300">
               {t.presentation.conferenceSubtitle}
             </p>
-            <p className="border-y border-slate-200 py-4 text-sm italic text-slate-600 dark:border-slate-800 dark:text-slate-300">
-              {t.presentation.conferenceCaption}
-            </p>
+            {t.presentation.conferenceCaption && (
+              <p className="border-y border-slate-200 py-4 text-sm italic text-slate-600 dark:border-slate-800 dark:text-slate-300">
+                {t.presentation.conferenceCaption}
+              </p>
+            )}
             <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
               <Eye className="h-4 w-4 shrink-0 text-[#25358B] dark:text-[#8CA2FF]" />
               <span>{t.presentation.privacyNote}</span>

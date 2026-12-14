@@ -31,7 +31,7 @@ export const fr: TranslationBundle = {
   },
   hero: {
     subtitle:
-      "Cabinet d'avocats à Yaoundé (Efoulan Pont) et Cabinet d'avocats au Cameroun à dimension internationale — Conseil, Assistance, Défense et Représentation.",
+      "Cabinet d'avocats RODRIGUE NJIKE à Yaoundé, Avocats au Barreau du Cameroun — Conseil, Assistance, Défense et Représentation.",
     primaryCta: "Solliciter une consultation",
     secondaryCta: "Découvrir nos expertises",
     statDomains: "09",
@@ -146,9 +146,8 @@ export const fr: TranslationBundle = {
       },
     ],
     conferenceTitle: "Interventions & Colloques Juridiques",
-    conferenceSubtitle:
-      "Maître Rodrigue NJIKE intervenant sur le contentieux foncier au Cameroun et la rigueur de l'argumentation juridique.",
-    conferenceCaption: "Allocution sur le titre foncier dérivé et l'articulation des moyens juridiques.",
+    conferenceSubtitle: "Prise de parole de Maître Rodrigue NJIKE devant ses confrères.",
+    conferenceCaption: "",
     methodTitle: "6. Notre Approche et Notre Méthode de Travail",
     methodSubtitle: "Le Cabinet privilégie une démarche structurée, fondée sur l'écoute, l'analyse, la stratégie et le suivi.",
     commitmentsTitle: "7. Nos Engagements envers Nos Clients",

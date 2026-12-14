@@ -145,9 +145,8 @@ export const es: TranslationBundle = {
       },
     ],
     conferenceTitle: "Ponencias y Coloquios Jurídicos",
-    conferenceSubtitle:
-      "Maître Rodrigue NJIKE abordando el contencioso inmobiliario en Camerún y la técnica de argumentación jurídica.",
-    conferenceCaption: "Discurso sobre el título inmobiliario derivado y el desarrollo de medios jurídicos.",
+    conferenceSubtitle: "Intervención de Maître Rodrigue NJIKE ante sus colegas.",
+    conferenceCaption: "",
     methodTitle: "6. Nuestro Enfoque y Método de Trabajo",
     methodSubtitle: "El Bufete aplica una metodología estructurada basada en la escucha, el análisis, la estrategia y el seguimiento.",
     commitmentsTitle: "7. Nuestros Compromisos con los Clientes",

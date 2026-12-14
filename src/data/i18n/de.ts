@@ -121,9 +121,8 @@ export const de: TranslationBundle = {
       { src: "/assets/processed/clean_13_culture.jpg", caption: "Kulturelle Verbundenheit in Kamerun", context: "Identität und Nähe" },
     ],
     conferenceTitle: "Vorträge & Juristische Kolloquien",
-    conferenceSubtitle:
-      "Maître Rodrigue NJIKE über kamerunisches Grundstücksprozessrecht und strukturierte juristische Argumentation.",
-    conferenceCaption: "Fachvortrag über abgeleitete Grundbuchtitel und juristische Beweisführung.",
+    conferenceSubtitle: "Ansprache von Maître Rodrigue NJIKE vor seinen Kollegen.",
+    conferenceCaption: "",
     methodTitle: "6. Unsere Arbeitsweise und Methodik",
     methodSubtitle: "Ein strukturierter Prozess aus Zuhören, Analyse, Strategie und konsequenter Begleitung.",
     commitmentsTitle: "7. Unsere Verpflichtungen gegenüber Mandanten",

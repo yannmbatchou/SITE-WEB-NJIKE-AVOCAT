@@ -146,9 +146,8 @@ export const en: TranslationBundle = {
       },
     ],
     conferenceTitle: "Addresses & Legal Symposia",
-    conferenceSubtitle:
-      "Maître Rodrigue NJIKE speaking on land title litigation in Cameroon and the discipline of appellate legal reasoning.",
-    conferenceCaption: "Address on derived land titles and articulating legal grounds before the court.",
+    conferenceSubtitle: "Address by Maître Rodrigue NJIKE before his fellow attorneys.",
+    conferenceCaption: "",
     methodTitle: "6. Our Approach & Working Methodology",
     methodSubtitle: "The Firm follows a structured methodology grounded in listening, analysis, strategy, and follow-up.",
     commitmentsTitle: "7. Our Commitments to Clients",
